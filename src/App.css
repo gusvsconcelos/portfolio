@@ -4,24 +4,25 @@
 
 @theme {
   /*
-    Neutral scale: a single hue family (OKLCH H=248, blue-gray).
-    Lightness alone separates the steps, so both themes share one tone.
+    Urban / dystopian monochrome: concrete neutrals with a cool tech-green
+    accent. Low saturation, low contrast, easy on the eyes.
+
+    --color-accent: the normal green. Used for already-green elements and for
+    neutral elements that turn green (e.g. project cards on hover).
+    --color-accent-hover: a brighter green, only for elements that are already
+    green and get an extra highlight on hover.
   */
 
   /* Light theme (default) */
-  --color-bg-1: #f9fafb;
+  --color-bg-1: #efefee;
 
-  --color-fg-1: #1f2933;
-  --color-fg-2: #495662;
+  --color-fg-1: #262626;
+  --color-fg-2: #5d5d5a;
 
-  --color-line: #495662;
+  --color-line: #b8bfba;
 
-  /*
-    Accent scale: single hue/chroma family (OKLCH H≈190, C≈0.064).
-    Only lightness changes between themes so the tone stays identical.
-  */
-  --color-accent: #599692;
-  --color-accent-hover: #3e7b77;
+  --color-accent: #45675e;
+  --color-accent-hover: #315044;
 
   /* Font */
   --font-display: "Supreme", ui-sans-serif, system-ui, sans-serif;
@@ -41,16 +42,16 @@ html {
 }
 
 html.dark {
-  --color-bg-1: #0c0f11;
+  --color-bg-1: #131313;
 
-  --color-fg-1: #b1b8be;
-  --color-fg-2: #767e86;
+  --color-fg-1: #bfbfbb;
+  --color-fg-2: #8c8c89;
 
   /* Borders stay a step darker than body text in dark mode. */
-  --color-line: #616870;
+  --color-line: #2a2f2d;
 
-  --color-accent: #94d2cd;
-  --color-accent-hover: #b0f0eb;
+  --color-accent: #6f9187;
+  --color-accent-hover: #a8cfc2;
 }
 
 ::-webkit-scrollbar {

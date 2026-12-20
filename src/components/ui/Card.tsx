@@ -21,7 +21,7 @@ export default function Card({
       href={url}
       target="_blank"
       rel="noopener noreferrer"
-      className="group flex flex-col sm:flex-row gap-4 p-4 rounded-sm border-solid border border-line hover:border-accent-hover transition-[border-color] duration-300 hover:duration-400 active:opacity-80 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+      className="group flex flex-col sm:flex-row gap-4 p-4 rounded-sm border-solid border border-line hover:border-accent transition-[border-color] duration-300 hover:duration-400 active:opacity-80 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
     >
       {/*Card thumbnail*/}
       {thumbnail && (
@@ -39,7 +39,7 @@ export default function Card({
       {/*Title/description/badges*/}
       <div>
         {/*Title*/}
-        <h3 className="text-xl font-semibold text-fg-1 group-hover:text-accent-hover transition-colors duration-300 group-hover:duration-400">
+        <h3 className="text-xl font-semibold text-fg-1 group-hover:text-accent transition-colors duration-300 group-hover:duration-400">
           {title}
         </h3>
 

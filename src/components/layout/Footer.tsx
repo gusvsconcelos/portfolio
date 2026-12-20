@@ -7,7 +7,7 @@ export default function Footer() {
         href={site.social.linkedin}
         target="_blank"
         rel="noopener noreferrer"
-        className="text-fg-2 hover:text-accent-hover transition-colors duration-300 hover:duration-400 active:opacity-80 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+        className="text-fg-2 hover:text-accent transition-colors duration-300 hover:duration-400 active:opacity-80 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
       >
         &copy; {new Date().getFullYear()} {site.name}
       </a>
