@@ -33,6 +33,14 @@ export const projects: Project[] = [
   },
   {
     thumbnail: shoppinglist,
+    title: "QA Shopping List",
+    description:
+      "Projeto de portfólio focado em Qualidade de Software, construído a partir de uma aplicação web pequena (uma lista de compras em JavaScript puro) e de uma suíte automatizada com Playwright.",
+    url: "https://github.com/gusvsconcelos/qa-shopping-list",
+    techs: ["playwright", "typescript", "javascript", "html", "css"],
+  },
+  {
+    thumbnail: shoppinglist,
     title: "Shopping List",
     description:
       "Um experimento simples com JavaScript puro, manipulação do DOM e persistência de dados no LocalStorage, aplicado a uma lista de compras.",

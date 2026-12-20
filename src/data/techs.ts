@@ -4,6 +4,7 @@ export type Tech =
   | "html"
   | "css"
   | "typescript"
+  | "playwright"
   | "react"
   | "nextjs"
   | "tailwindcss"
@@ -31,6 +32,7 @@ export const techColors: Record<Tech, TechColor> = {
   html: { light: "#ac4211", dark: "#d4673c" },
   css: { light: "#26699a", dark: "#4d8ec0" },
   typescript: { light: "#35689b", dark: "#588bc1" },
+  playwright: { light: "#2a6f36", dark: "#50955c" },
   react: { light: "#086e82", dark: "#4fa3b8" },
   nextjs: { light: "#444444", dark: "#888888" },
   tailwindcss: { light: "#00706b", dark: "#4fafa8" },
