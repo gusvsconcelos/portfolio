@@ -1,7 +1,8 @@
 import type { Tech } from "./techs";
 import movieRoulette from "../assets/thumbnails/movie-roulette.webp";
 import n8nAssistant from "../assets/thumbnails/n8n-assistant.webp";
-import shoppinglist from "../assets/thumbnails/shoppinglist.webp";
+import shoppingList from "../assets/thumbnails/shopping-list.webp";
+import qaShoppingList from "../assets/thumbnails/qa-shopping-list.webp";
 import dailyway from "../assets/thumbnails/dailyway.webp";
 import stakeLab from "../assets/thumbnails/stakelab.webp";
 import weatherPy from "../assets/thumbnails/weather-py.webp";
@@ -32,7 +33,7 @@ export const projects: Project[] = [
     techs: ["n8n", "ollama", "javascript", "postgresql", "docker"],
   },
   {
-    thumbnail: shoppinglist,
+    thumbnail: qaShoppingList,
     title: "QA Shopping List",
     description:
       "Projeto de portfólio focado em Qualidade de Software, construído a partir de uma aplicação web pequena (uma lista de compras em JavaScript puro) e de uma suíte automatizada com Playwright.",
@@ -40,7 +41,7 @@ export const projects: Project[] = [
     techs: ["playwright", "typescript", "javascript", "html", "css"],
   },
   {
-    thumbnail: shoppinglist,
+    thumbnail: shoppingList,
     title: "Shopping List",
     description:
       "Um experimento simples com JavaScript puro, manipulação do DOM e persistência de dados no LocalStorage, aplicado a uma lista de compras.",
