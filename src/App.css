@@ -3,16 +3,6 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  /*
-    Urban / dystopian monochrome: concrete neutrals with a cool tech-green
-    accent. Low saturation, low contrast, easy on the eyes.
-
-    --color-accent: the normal green. Used for already-green elements and for
-    neutral elements that turn green (e.g. project cards on hover).
-    --color-accent-hover: a brighter green, only for elements that are already
-    green and get an extra highlight on hover.
-  */
-
   /* Light theme (default) */
   --color-bg-1: #efefee;
 
