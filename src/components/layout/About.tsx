@@ -10,24 +10,25 @@ export default function About() {
         {/* About me */}
         <div className="flex flex-col gap-4">
           <p>
-            Sou Desenvolvedor Full Stack e graduando em Análise e
-            Desenvolvimento de Sistemas. Venho desenvolvendo projetos próprios
-            para colocar em prática meus conhecimentos, trabalhando tanto no
-            frontend quanto no backend de aplicações web.
+            Sou desenvolvedor e Analista de QA, formado em Análise e
+            Desenvolvimento de Sistemas. Hoje trabalho na CodXis com qualidade
+            de software em produtos web e mobile e, fora do trabalho, sigo
+            desenvolvendo projetos pessoais.
           </p>
 
           <p>
-            Minha stack principal envolve React, TypeScript, Tailwind CSS e
-            Node.js. Também trabalho com Python, PostgreSQL e Docker em meus
-            estudos e projetos.
+            Boa parte do que aparece por aqui vem desses projetos. Gosto de
+            construir aplicações web do início ao fim, principalmente com
+            React, TypeScript, Node.js e Python.
           </p>
 
           <p>
-            Atualmente, atuo como Analista de QA na CodXis. A experiência com
-            testes me permite olhar para o software além da implementação,
-            entendendo melhor como as funcionalidades se comportam e
-            identificando problemas que poderiam passar despercebidos durante o
-            desenvolvimento.
+            No QA, meu dia a dia passa por testes manuais, automação
+            end-to-end com Playwright e Robot Framework, testes de API com
+            Postman e Newman e automação mobile Android com Appium. Também
+            integro esses testes em pipelines com GitHub Actions. Como também
+            programo, consigo investigar problemas com mais contexto e, quando
+            faz sentido, criar ferramentas para facilitar o trabalho.
           </p>
         </div>
       </div>
