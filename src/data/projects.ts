@@ -17,14 +17,6 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    thumbnail: movieRoulette,
-    title: "Movie Roulette",
-    description:
-      "Um aplicativo web que ajuda os usuários a escolher o que assistir, selecionando aleatoriamente um filme da API do TMDB, além de exibir filmes atualmente em cartaz nos cinemas.",
-    url: "https://github.com/gusvsconcelos/movie-roulette",
-    techs: ["typescript", "react", "tailwindcss"],
-  },
-  {
     thumbnail: n8nAssistant,
     title: "n8n Assistant",
     description:
@@ -41,12 +33,12 @@ export const projects: Project[] = [
     techs: ["playwright", "typescript", "javascript", "html", "css"],
   },
   {
-    thumbnail: shoppingList,
-    title: "Shopping List",
+    thumbnail: movieRoulette,
+    title: "Movie Roulette",
     description:
-      "Um experimento simples com JavaScript puro, manipulação do DOM e persistência de dados no LocalStorage, aplicado a uma lista de compras.",
-    url: "https://github.com/gusvsconcelos/shopping-list",
-    techs: ["javascript", "html", "css"],
+      "Um aplicativo web que ajuda os usuários a escolher o que assistir, selecionando aleatoriamente um filme da API do TMDB, além de exibir filmes atualmente em cartaz nos cinemas.",
+    url: "https://github.com/gusvsconcelos/movie-roulette",
+    techs: ["typescript", "react", "tailwindcss"],
   },
   {
     thumbnail: dailyway,
@@ -54,6 +46,14 @@ export const projects: Project[] = [
     description:
       "Um aplicativo web que combina uma lista de tarefas com um sistema de sequência diária para ajudar os usuários a manter a consistência.",
     url: "https://github.com/gusvsconcelos/dailyway",
+    techs: ["javascript", "html", "css"],
+  },
+  {
+    thumbnail: shoppingList,
+    title: "Shopping List",
+    description:
+      "Um experimento simples com JavaScript puro, manipulação do DOM e persistência de dados no LocalStorage, aplicado a uma lista de compras.",
+    url: "https://github.com/gusvsconcelos/shopping-list",
     techs: ["javascript", "html", "css"],
   },
   {
